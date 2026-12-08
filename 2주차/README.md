@@ -2,7 +2,7 @@
 
 ## 🎮 2D World to 3D World
 
-**제작 기간**: 2026.09.04 ~ 2026.09.10 (7일)
+**제작 기간**: 2026.09.03 ~ 2026.09.10 (7일)
 
 **작업깃허브** : https://github.com/Kimyoungkyun-jg/week2team2/commits/main/
 
