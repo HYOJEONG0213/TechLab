@@ -15,9 +15,8 @@
 - Depth of Field, 천(Cloth) 렌더링 등 렌더링 효과 확장
 
 ## 👥 담당
-- PhysicsAsset, BodySetup, FKAggregateGeom 등 물리 에셋 자료구조 설계
-- ConstraintTemplate(Swing / Twist 자유도) 및 PhysicalMaterial 구현
-- CollisionChannel 기반 필터 셰이더 구현 (채널 판정, 접촉 알림, Kinematic 필터링)
-- PhysicsQuery 6종(Raycast · Sweep · Overlap의 Single/Multi) 구현
-- PhysX onContact을 OnComponentHit으로 연결해 FHitResult 전달
-- PhysicsDebugDraw 및 에디터 Collision Responses 편집 UI 추가
+- PhysicsAsset, BodySetup, ConstraintTemplate, PhysicalMaterial 등 물리 에셋 자료구조 설계
+- CollisionChannel 필터 셰이더 구현 (Block / Overlap 마스크, 접촉 알림, Kinematic 필터링)
+- 디테일 패널에서 채널별 Collision Responses를 체크박스로 편집
+- PhysX 충돌 이벤트 콜백을 OnComponentHit으로 연결해 FHitResult 전달
+- PhysicsQuery 6종(Raycast · Sweep · Overlap) 및 물리 바디 디버그 드로우 구현
