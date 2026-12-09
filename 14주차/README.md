@@ -6,6 +6,9 @@
 
 **작업깃허브** : https://github.com/ppika-chu/week14_team7
 
+**영상** : https://youtu.be/8e_qEIgQBLk 
+
+
 ## ✨ 주요 기능
 
 - Recast / Detour 기반 NavMesh 빌드 파이프라인 구현
