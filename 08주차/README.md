@@ -21,3 +21,5 @@
 - 광원다단계 Shadow Map 컬링 구현(밝기, 반경, Caster/Receiver 유무, 광원 Frustum, 화면 점유율 기준)
 - stat shadow 통계(캐시 적중, 메모리), 스트레스 테스트씬으로 최적화 검증
 - ReceiveShadow 플래그를 Uber Shader 퍼뮤테이션으로 연결 
+
+![그림자 아트](shadow_art.gif)
