@@ -4,7 +4,7 @@
 
 **제작 기간**: 2026.12.03 ~ 2026.12.07 (5일)
 
-**작업깃허브** : https://github.com/Y0ngjun/GTL4WEEK15TEAM6
+**작업깃허브** : https://github.com/HYOJEONG0213/MapleBonk (웹공개용)
 
 **영상** : https://youtu.be/Vtfc8L0vC2I
 
